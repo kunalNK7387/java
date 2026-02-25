@@ -129,6 +129,45 @@ public class arrayproblem2 {
             System.err.println("found");
         }
       }
-  }*/
- 
+  }
+//problem 6= Find the second largest element.
+public static void main(String[] args) {
+    int arr[]={1,2,4,5,6};
+    int max=arr[0];
+    for(int i=0;i< arr.length;i++){
+        if(arr[i]>max){
+            max=arr[i-1];
+        }
+    }
+    System.out.println(""+max);
+}
+//Check if array is sorted or not.
+public static void main(String[] args) {
+    int arr[]={1,4,5,2,6};
+    boolean shorted=true;
+    for(int i=0;i< arr.length;i++){
+        
+            if(arr[i]>arr[i+1]){
+                shorted=false;
+                break;
+            }     
+    }if(shorted){
+        System.out.println("shorted");
+    }else{
+        System.out.println("not");
+    }
+}*/
+public static void main(String[] args) {
+    int arr[]={1,2,5,3,2,4,2};
+    int count=0;
+    for(int i=0;i<arr.length;i++){
+        for(int j=i+1;j<arr.length;j++){
+        if(arr[i]==arr[j]){
+            count++;   
+        }
+        }
+    }
+    System.out.println(""+count);
+}
+
 }
